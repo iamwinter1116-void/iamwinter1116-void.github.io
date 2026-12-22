@@ -1,0 +1,5 @@
+# app-ads.txt for Iamvoid016
+# Replace the line below with the exact snippet AdMob gives you:
+# AdMob > Apps > app-ads.txt > How to set up app-ads.txt > copy
+# The pub- number must be your own publisher ID. See HUMAN_STEPS.md, step 5.
+google.com, pub-0000000000000000, DIRECT
